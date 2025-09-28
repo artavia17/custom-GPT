@@ -1,0 +1,124 @@
+.table-container {
+  margin: 16px 0;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.table-header {
+  display: flex;
+  justify-content: flex-end;
+  padding: 12px 16px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.download-excel-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  background: #007aff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.download-excel-btn:hover {
+  background: #0056b3;
+  transform: translateY(-1px);
+}
+
+.download-excel-btn:active {
+  transform: translateY(0);
+}
+
+.table-content {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.table-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0;
+}
+
+.table-content th,
+.table-content td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e9ecef;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.table-content th {
+  background: #f8f9fa;
+  font-weight: 600;
+  color: #495057;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.table-content td {
+  color: #212529;
+}
+
+.table-content tr:hover {
+  background: #f8f9fa;
+}
+
+.table-content tr:last-child td {
+  border-bottom: none;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .table-header {
+    padding: 10px 12px;
+  }
+
+  .download-excel-btn {
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+
+  .table-content th,
+  .table-content td {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+}
+
+/* Dark mode compatibility */
+/* @media (prefers-color-scheme: dark) {
+  .table-container {
+    background: #1c1c1e;
+    box-shadow: 0 1px 3px rgba(255, 255, 255, 0.1);
+  }
+
+  .table-header {
+    background: #2c2c2e;
+    border-bottom-color: #38383a;
+  }
+
+  .table-content th {
+    background: #2c2c2e;
+    color: #f2f2f7;
+    border-bottom-color: #38383a;
+  }
+
+  .table-content td {
+    color: #f2f2f7;
+    border-bottom-color: #38383a;
+  }
+
+  .table-content tr:hover {
+    background: #2c2c2e;
+  }
+} */
